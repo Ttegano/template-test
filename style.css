@@ -36,3 +36,31 @@ h1{
   left: 50%;
   transform: translate(-50%, -50%);
 }
+
+/* image-container  */
+
+.image-container {
+  margin: 10px 30%;
+  border: solid red 5px;
+}
+
+.image-container img{
+  width: 100%;
+  margin-top: 10px; 
+}
+
+/* media query: large smartphone */
+
+@media screen and (max-width: 600px) {
+  h1 {
+    font-size: 20px; 
+  }
+
+  .image-container {
+    margin: 10px;
+  }
+
+  .image-container img{
+    width: 100%;
+  }              
+}
